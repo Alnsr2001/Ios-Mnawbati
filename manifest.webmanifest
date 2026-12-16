@@ -1,0 +1,32 @@
+{
+  "name": "مناوباتي",
+  "short_name": "مناوباتي",
+  "description": "تطبيق عربي لعرض جدول المناوبات اليومية والتقويم الشهري مع تمييز أيام العمل وتعدد السمات.",
+  "dir": "rtl",
+  "lang": "ar",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F3F8F9",
+  "theme_color": "#0B6E75",
+  "icons": [
+    {
+      "src": "./assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
